@@ -15,4 +15,4 @@ This project explores historical movie production costs and uses **Linear Regres
 * [cite_start]**Scikit-Learn** (Linear Regression) [cite: 151]
 
 ## Results
-The model predicts a steady trend in production costs, with the forecast for 2027 reaching approximately $[Insert your result from code output].
+The model predicts a steady trend in production costs, with the forecast for 2027 reaching approximately.
